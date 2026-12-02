@@ -1,5 +1,5 @@
 # 3D-Vision-Benchmark
-This repository contains the code and resources required to reproduce the benchmark results presented in our SIBGRAPI 2026 paper, Evaluating 2D and 3D-Aware Vision Foundation Models for Vehicle Attribute Recognition (available both in [IEEE Explorer](https://ieeexplore.ieee.org/document/11799090) and [arXivh](ttps://arxiv.org/abs/2608.29929)).
+This repository contains the code and resources required to reproduce the benchmark results presented in our SIBGRAPI 2026 paper, Evaluating 2D and 3D-Aware Vision Foundation Models for Vehicle Attribute Recognition (available both in [IEEE Explorer](https://ieeexplore.ieee.org/document/11799090) and [arXiv](https://arxiv.org/abs/2608.29929)).
 
 ## About the benchmark
 Our work investigates the effectiveness of vision foundation models for vehicle attribute recognition. The benchmark provides a systematic assessment of the performance of 14 different state-of-the-art models across three vehicle recognition tasks: type, make, and model classification. We evaluate the models as frozen feature extractors using linear probing and further assess their robustness under few-shot learning and out-of-distribution (OOD) domain shifts. In particular, we investigate whether incorporating 3D information into the learned representations provides an advantage over conventional 2D vision foundation models. 
