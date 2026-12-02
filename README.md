@@ -8,17 +8,18 @@ Our work investigates the effectiveness of vision foundation models for vehicle 
 If you find this repository useful in your research, please cite our paper:
 
 ```
-@article{delazeri2026evaluating,
+@inproceedings{delazeri2026evaluating,
   title = {Evaluating {2D} and {3D}-Aware Vision Foundation Models for Vehicle Attribute Recognition},
   author = {Alexandre V. {Delazeri} and Gabriel E. {Lima} and Eduil {Nascimento Jr.} and Rayson {Laroca} and David {Menotti}},
   year = {2026},
-  journal = {Conference on Graphics, Patterns and Images (SIBGRAPI)},
+  booktitle = {Conference on Graphics, Patterns and Images (SIBGRAPI)},
   volume = {},
   number = {},
   pages = {1-6},
-  doi = {},
+  doi = {10.1109/SIBGRAPI72550.2026.11799090},
   issn = {},
 }
+
 ```
 <!-- TODO (stage 4): one-paragraph description of what this benchmark measures
      and a link to the paper once available. -->
